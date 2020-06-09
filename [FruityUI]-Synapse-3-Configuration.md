@@ -13,6 +13,6 @@ For now, only the type `raw` is supported, but more modes could be supported in 
 
 In order to learn how to build a rows array for your device, please choose your device:
 
- - [Base Station Chroma](#)
- - [Huntsman Elite](#)
- - [Mamba Hyperflux](#)
+ - [Base Station Chroma](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Base-Station-Chroma)
+ - [Huntsman Elite](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Huntsman-Elite)
+ - [Mamba Hyperflux](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Mamba-Hyperflux)
