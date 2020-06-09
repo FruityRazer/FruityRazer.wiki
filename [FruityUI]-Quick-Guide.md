@@ -6,7 +6,7 @@ It has a cute little snake icon: <img src="https://raw.githubusercontent.com/Fru
 
 By clicking it, you get access to a contextual menu that allows you to start/stop the engine, force a re-sync, or access some preferences.
 
-To open the main window of the app, just go to `Preferences > Open Fruity UI`.
+To open the main window of the app, just go to `Preferences > Open Fruity UI`. If you don't have any saved configurations yet, this window should have opened automatically (as of version 1.1.4).
 
 ## Main Window
 
