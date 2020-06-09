@@ -2,9 +2,8 @@
 [Download FruityUI](https://github.com/FruityRazer/FruityUI/releases)
 
 ### FruityUI Guide
-* [Quick Guide](#)
-* [Synapse 2](#)
-* [Synapse 3](#)
+* [Quick Guide](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Quick-Guide)
+* [Synapse 3 Configuration](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration)
   * [Base Station Chroma](#)
   * [Huntsman Elite](#)
   * [Mamba Hyperflux](#)
