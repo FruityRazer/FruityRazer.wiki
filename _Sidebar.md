@@ -1,1 +1,1 @@
-[Download latest FruityUI](https://github.com/FruityRazer/FruityUI/releases)
+[Download FruityUI](https://github.com/FruityRazer/FruityUI/releases)
