@@ -9,4 +9,6 @@
   * [Mamba Hyperflux](https://github.com/FruityRazer/Wiki/wiki/%5BSynapse-3%5D-Mamba-Hyperflux)
 
 ### FruityKit Guide
-* [Adding New Devices]()
+* [Adding New Devices](#)
+  * [Synapse 2](#)
+  * [Synapse 3](#)
