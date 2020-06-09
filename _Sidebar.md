@@ -1,3 +1,4 @@
+# Navigation
 [Download FruityUI](https://github.com/FruityRazer/FruityUI/releases)
 ***
 * [Synapse 2](https://github.com/FruityRazer/Wiki/wiki/Synapse-2)
