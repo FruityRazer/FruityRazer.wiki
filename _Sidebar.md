@@ -4,9 +4,9 @@
 ### FruityUI Guide
 * [Quick Guide](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Quick-Guide)
 * [Synapse 3 Configuration](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration)
-  * [Base Station Chroma](https://github.com/FruityRazer/FruityRazer/wiki/Synapse-3-Configuration-for-Base-Station-Chroma)
-  * [Huntsman Elite](https://github.com/FruityRazer/FruityRazer/wiki/Synapse-3-Configuration-for-Huntsman-Elite)
-  * [Mamba Hyperflux](https://github.com/FruityRazer/FruityRazer/wiki/Synapse-3-Configuration-for-Mamba-Hyperflux)
+  * [Base Station Chroma](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Base-Station-Chroma)
+  * [Huntsman Elite](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Huntsman-Elite)
+  * [Mamba Hyperflux](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Mamba-Hyperflux)
 
 ### FruityKit Guide
 * [Adding New Devices](#)
