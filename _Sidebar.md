@@ -12,3 +12,4 @@
 * [Adding New Devices](#)
   * [Synapse 2](#)
   * [Synapse 3](#)
+* [Framework API](#)
