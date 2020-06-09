@@ -34,6 +34,6 @@ Synapse 3 mode is more complicated, but also offers more options, like per-key c
 
 For now, you need to supply FruityRazer with a configuration JSON.
 
-Please click [here](#) in order to find out how to build a configuration JSON for your specific device.
+Please click [here](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration) in order to find out how to build a configuration JSON for your specific device.
 
 <img src="https://raw.githubusercontent.com/FruityRazer/FruityRazer/master/images/Synapse3.png" width="100%">
