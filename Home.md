@@ -1,3 +1,6 @@
-FruityRazer Wiki
+# FruityRazer Wiki
 
-Here you'll find documentation articles for both [FruityKit](https://github.com/FruityRazer/FruityKit) and [FruityUI](https://github.com/FruityRazer/FruityUI).
+Here you'll find documentation articles for: 
+
+ - [FruityUI](https://github.com/FruityRazer/FruityUI) - "Official" front-facing app
+ - [FruityKit](https://github.com/FruityRazer/FruityKit) - Framework for developers
