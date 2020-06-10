@@ -14,3 +14,6 @@
   * [Synapse 2](#)
   * [Synapse 3](#)
 * [Framework API](#)
+  * [FruityRazer](#)
+  * [RazerDevice / VersionedRazerDevice](#)
+  * [SynapseHandle](#)
