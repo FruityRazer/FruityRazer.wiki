@@ -15,5 +15,5 @@
   * [Synapse 3](#)
 * [Framework API](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API)
   * [FruityRazer](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-FruityRazer)
-  * [RazerDevice / VersionedRazerDevice](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-RazerDevice-and-VersionedRazerDevice)
+  * [Device](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-Device)
   * [SynapseHandle](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-SynapseHandle)
