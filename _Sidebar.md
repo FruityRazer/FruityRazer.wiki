@@ -13,7 +13,7 @@
 * [Adding New Devices](#)
   * [Synapse 2](#)
   * [Synapse 3](#)
-* [Framework API](#)
+* [Framework API](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API)
   * [FruityRazer](#)
   * [RazerDevice / VersionedRazerDevice](#)
   * [SynapseHandle](#)
