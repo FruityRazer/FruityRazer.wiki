@@ -7,6 +7,7 @@
   * [Base Station Chroma](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Base-Station-Chroma)
   * [Huntsman Elite](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Huntsman-Elite)
   * [Mamba Hyperflux](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-Synapse-3-Configuration-for-Mamba-Hyperflux)
+* [iCloud Sync](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityUI%5D-iCloud-Sync)
 
 ### FruityKit Guide
 * [Adding New Devices](#)
