@@ -17,3 +17,6 @@
   * [FruityRazer](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-FruityRazer)
   * [Device](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-Device)
   * [SynapseHandle](https://github.com/FruityRazer/FruityRazer/wiki/%5BFruityKit%5D-Framework-API-SynapseHandle)
+
+### Miscellaneous
+* [Sponsorships](https://github.com/FruityRazer/FruityRazer/wiki/Sponsorships)
